@@ -5,7 +5,7 @@
   <img src="assets/career-light.svg" width="100%" alt="Luan de Moura, Frontend Software Engineer. Angular, TypeScript and RxJS. An RxJS marble diagram merges his years at POGO, Shuffle Up and his own project into one career stream that stays open for what comes next.">
 </picture>
 
-I have 6+ years of experience, including an internship, building web applications. Most recently I worked remotely as a senior frontend engineer on an iGaming platform for European markets, where one Angular codebase powered every brand.
+I have 6+ years of experience, including an internship, building web applications. Most recently I worked remotely as a Frontend Software Engineer on an iGaming platform for European markets, where one Angular codebase powered every brand.
 
 - Built configurable multi-theme support with Angular, TypeScript and RxJS, with the old flow kept as a fallback
 - Helped create real-time player levels over WebSockets, including heartbeat and reconnection on the frontend
